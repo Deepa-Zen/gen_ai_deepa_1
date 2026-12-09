@@ -35,6 +35,8 @@ Once running, open `http://localhost:8501` locally or `http://<YOUR_LAN_IP>:8501
 
 ## Deploy on Render
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FDeepa-Zen%2Fgen_ai_deepa_1)
+
 This repository includes a Render Blueprint in `render.yaml`. In Render, create a new Blueprint and select this repository. Render installs `requirements.txt` and runs `python run.py`; the UI binds to Render's assigned `PORT`, while the REST API remains available locally to the UI on port 8000.
 
 The free demo service uses an ephemeral SQLite directory. Seed users and posts are created automatically on first start, and data can reset after a restart or redeploy. The Blueprint generates fresh signing and inbound API secrets for the service.
