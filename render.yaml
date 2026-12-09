@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: intrasocial-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /
+    envVars:
+      - key: INTRASOCIAL_DATA_DIR
+        value: /tmp/intrasocial-data
+      - key: INTRASOCIAL_SECRET_KEY
+        generateValue: true
+      - key: INTRASOCIAL_INBOUND_API_KEY
+        generateValue: true

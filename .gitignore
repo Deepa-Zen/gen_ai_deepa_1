@@ -2,3 +2,9 @@
 __pycache__/
 .pytest_cache/
 .env
+
+data/*.db
+data/*.db-*
+data/.jwt_secret
+data/.inbound_api_key
+data/uploads/

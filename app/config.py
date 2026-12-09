@@ -60,7 +60,7 @@ class Settings:
     app_name: str = "IntraSocial"
     host: str = os.environ.get("INTRASOCIAL_HOST", "0.0.0.0")
     api_port: int = int(os.environ.get("INTRASOCIAL_API_PORT", "8000"))
-    ui_port: int = int(os.environ.get("INTRASOCIAL_UI_PORT", "8501"))
+    ui_port: int = int(os.environ.get("PORT", os.environ.get("INTRASOCIAL_UI_PORT", "8501")))
     db_path: Path = Path(os.environ.get("INTRASOCIAL_DB_PATH", DATA_DIR / "intrasocial.db"))
     secret_key: str = _load_or_create_secret(DATA_DIR / ".jwt_secret")
     inbound_api_key: str = _load_or_create_webhook_key(DATA_DIR / ".inbound_api_key")
